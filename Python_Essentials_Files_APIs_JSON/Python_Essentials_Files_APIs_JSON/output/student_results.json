@@ -1,0 +1,82 @@
+[
+    {
+        "student_id": 1,
+        "name": "Manoj",
+        "marks": [
+            85,
+            90,
+            78
+        ],
+        "total": 253,
+        "average": 84.33,
+        "grade": "A",
+        "supplementary_info": {
+            "email": "Sincere@april.biz",
+            "city": "Gwenborough"
+        }
+    },
+    {
+        "student_id": 2,
+        "name": "Rahul",
+        "marks": [
+            72,
+            68,
+            75
+        ],
+        "total": 215,
+        "average": 71.67,
+        "grade": "B",
+        "supplementary_info": {
+            "email": "Shanna@melissa.tv",
+            "city": "Wisokyburgh"
+        }
+    },
+    {
+        "student_id": 3,
+        "name": "Anjali",
+        "marks": [
+            95,
+            92,
+            96
+        ],
+        "total": 283,
+        "average": 94.33,
+        "grade": "A+",
+        "supplementary_info": {
+            "email": "Nathan@yesenia.net",
+            "city": "McKenziehaven"
+        }
+    },
+    {
+        "student_id": 4,
+        "name": "Kiran",
+        "marks": [
+            55,
+            60,
+            58
+        ],
+        "total": 173,
+        "average": 57.67,
+        "grade": "D",
+        "supplementary_info": {
+            "email": "Julianne.OConner@kory.org",
+            "city": "South Elvis"
+        }
+    },
+    {
+        "student_id": 5,
+        "name": "Priya",
+        "marks": [
+            80,
+            85,
+            88
+        ],
+        "total": 253,
+        "average": 84.33,
+        "grade": "A",
+        "supplementary_info": {
+            "email": "Lucio_Hettinger@annie.ca",
+            "city": "Roscoeview"
+        }
+    }
+]
